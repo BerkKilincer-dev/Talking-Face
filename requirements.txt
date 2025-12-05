@@ -1,0 +1,52 @@
+# 🎭 Duygusal Gelişmiş Sesli Asistan - Gerekli Kütüphaneler
+
+# Temel ses işleme
+SpeechRecognition==3.10.0
+pyaudio==0.2.14
+pygame==2.5.2
+
+# Metin-ses dönüşümü
+gTTS==2.4.0
+
+# AI ve makine öğrenmesi
+google-generativeai==0.3.2
+
+# 🔐 Güvenlik ve konfigürasyon
+python-dotenv==1.0.0
+
+# 🎭 Duygusal analiz için ses işleme
+librosa==0.10.1              # MFCC, spektral özellikler
+scipy==1.11.4                # Sinyal işleme, filtreler
+numpy==1.26.4                # Numerik hesaplamalar
+
+# Konuşma aktivitesi tespiti
+# webrtcvad==2.0.10  # Windows'ta Visual C++ Build Tools gerektirir - devre dışı
+
+# Genel yardımcı kütüphaneler
+pathlib2==2.3.7
+
+# Ses format desteği
+soundfile==0.12.1
+
+# 🎭 Duygusal işleme için ek kütüphaneler
+# matplotlib==3.8.2           # Grafik çıktıları (opsiyonel)
+# seaborn==0.13.0             # Daha güzel grafikler (opsiyonel)
+
+# Performans ve optimizasyon (opsiyonel)
+# numba==0.58.1               # Hızlandırma
+
+# Hata ayıklama ve logging
+colorama==0.4.6
+
+# Opsiyonel: Daha gelişmiş ses işleme ve duygu analizi
+# torch==2.1.0                # PyTorch (büyük boyut - gelecek özellikler için)
+# torchaudio==2.1.0           # PyTorch Audio (büyük boyut - gelecek özellikler için)
+# transformers==4.35.0        # Hugging Face modelleri (gelecek - çok dilli duygu analizi)
+
+# 🎭 YENİ DUYGUSAL ÖZELLİKLER:
+# ✅ Ses duygu analizi (pitch, enerji, spektral özellikler)
+# ✅ Metin duygu analizi (Türkçe duygu sözlüğü)
+# ✅ Duygusal hafıza sistemi (ruh hali takibi)
+# ✅ Empati tabanlı AI yanıtları
+# ✅ Duygusal TTS (tonlama değişiklikleri)
+# ✅ Gerçek zamanlı duygu tespiti
